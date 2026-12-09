@@ -1,6 +1,6 @@
 cask "dropexe" do
-  version "1.2.0"
-  sha256 "3989b9d7905542c9c7c1bd3d1a51c074602f739de93f9a71923f2664839a7e2c"
+  version "1.2.2"
+  sha256 "2e3d14bbe567aa555890354641ac55ce5f89af7df97bec3390679ad8351724f2"
 
   url "https://github.com/hollowbit-dev/dropexe/releases/download/v#{version}/DropExe-#{version}-mac-arm64.dmg"
   name "DropExe"
